@@ -11,6 +11,10 @@ html {
   font-family: "Open Sans", sans-serif;
 }
 
+.--hide {
+  display: none !important;
+}
+
 .container {
   max-width: 1400px;
   margin: 0 auto;
@@ -79,13 +83,13 @@ html {
   color: var(--accent-color);
 }
 
-#pokemons-list,
-#pokemons-list ul {
+#pokemon-list,
+#pokemon-list ul {
   padding: 0;
   list-style: none;
 }
 
-#pokemons-list {
+#pokemon-list {
   display: flex;
   gap: 2rem;
   flex-wrap: wrap;
@@ -128,10 +132,22 @@ html {
 
 .pokemon-card-types li {
   padding: 0.3rem;
-  background-color: green;
+  background-color: gray;
   color: var(--white);
   border-radius: 0.25rem;
   text-transform: uppercase;
+}
+
+.pokemon-card-types li.--type-grass {
+  background-color: green;
+}
+
+.pokemon-card-types li.--type-fire {
+  background-color: red;
+}
+
+.pokemon-card-types li.--type-poison {
+  background-color: purple;
 }
 
 .pokemon-card h3 {
